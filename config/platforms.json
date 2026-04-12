@@ -1,0 +1,67 @@
+{
+  "amazon": {
+    "name": "Amazon",
+    "base_url": "https://www.amazon.com",
+    "default_method": "http",
+    "supports": ["search", "product"],
+    "sites": ["com", "co.uk", "de", "co.jp", "fr", "it", "es", "ca"]
+  },
+  "tiktok_shop": {
+    "name": "TikTok Shop",
+    "base_url": "https://shop.tiktok.com",
+    "default_method": "browser",
+    "supports": ["search", "product"]
+  },
+  "shopee": {
+    "name": "Shopee",
+    "base_url": "https://shopee.sg",
+    "default_method": "http",
+    "supports": ["search", "product"],
+    "sites": ["sg", "my", "th", "vn", "ph", "id", "br", "tw"]
+  },
+  "lazada": {
+    "name": "Lazada",
+    "base_url": "https://www.lazada.sg",
+    "default_method": "browser",
+    "supports": ["search", "product"],
+    "sites": ["sg", "my", "th", "vn", "ph", "id"]
+  },
+  "ebay": {
+    "name": "eBay",
+    "base_url": "https://www.ebay.com",
+    "default_method": "http",
+    "supports": ["search", "product"],
+    "sites": ["com", "co.uk", "de", "au"]
+  },
+  "aliexpress": {
+    "name": "AliExpress",
+    "base_url": "https://www.aliexpress.com",
+    "default_method": "browser",
+    "supports": ["search", "product"]
+  },
+  "temu": {
+    "name": "Temu",
+    "base_url": "https://www.temu.com",
+    "default_method": "browser",
+    "supports": ["search", "product"]
+  },
+  "walmart": {
+    "name": "Walmart",
+    "base_url": "https://www.walmart.com",
+    "default_method": "http",
+    "supports": ["search", "product"]
+  },
+  "etsy": {
+    "name": "Etsy",
+    "base_url": "https://www.etsy.com",
+    "default_method": "http",
+    "supports": ["search", "product"]
+  },
+  "mercadolibre": {
+    "name": "Mercado Libre",
+    "base_url": "https://www.mercadolibre.com.mx",
+    "default_method": "http",
+    "supports": ["search", "product"],
+    "sites": ["mx", "ar", "br", "co", "cl", "pe"]
+  }
+}

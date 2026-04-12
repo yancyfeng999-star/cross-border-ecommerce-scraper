@@ -1,0 +1,30 @@
+{
+  "_comment": "复制此文件为 proxy.json 并填入你的代理服务 API Key",
+
+  "active_provider": null,
+
+  "brightdata": {
+    "host": "brd.superproxy.io",
+    "port": 22225,
+    "username": "your-username",
+    "password": "your-password"
+  },
+
+  "scraperapi": {
+    "api_key": "your-scraperapi-key"
+  },
+
+  "oxylabs": {
+    "host": "pr.oxylabs.io",
+    "port": 7777,
+    "username": "your-username",
+    "password": "your-password"
+  },
+
+  "custom": {
+    "proxies": [
+      "http://user:pass@proxy1:port",
+      "http://user:pass@proxy2:port"
+    ]
+  }
+}
