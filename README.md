@@ -1,3 +1,5 @@
+
+
 # 跨境电商数据获取工具
 
 通用跨境电商数据抓取工具，支持 10 大电商平台，可被任何 Agent/框架通过命令行调用。
@@ -72,4 +74,4 @@ python -m src.cli --platform ebay --action search --query "vintage watch" --prox
 python -m src.cli --platform <平台> --action <操作> [参数...] --format <格式>
 ```
 
-返回值：命令执行后在 `output/` 目录生成结果文件，控制台输出文件路径。
+返回值：命令执行后在 `output/` 目录生成结果文件，控制台输出文件路径；添加 `--stdout`（仅 `--format json`）可将 JSON 结果直接输出到 stdout，未指定 `--output` 时不保留导出文件。
